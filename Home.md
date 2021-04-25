@@ -1,4 +1,4 @@
-# Wealthy Way
+![Wealthy-Way-Title](https://user-images.githubusercontent.com/70000176/116011691-38e3f980-a5f4-11eb-9da5-799cc248fb1e.png)
 
 ## Introduction
 
@@ -82,11 +82,11 @@ A **Trainer** should be able to:
 
 ## Project Plan
 
-Work in progress...
+🚧 Work in progress...
 
 ## Code
 
-Work in progress...
+🚧 Work in progress...
 
 ## Documentation
 
@@ -100,6 +100,7 @@ Web App - Program Page
 
 Mobile App - Profile Dashboard
 ![Mobile-App-Profile-Dashboard](https://user-images.githubusercontent.com/70000176/116009711-26b08e00-a5e9-11eb-8902-8e68e745e89f.png)
+
 ## Presentation Deck
 
 Click [here](https://docs.google.com/presentation/d/1jFc0Ehhu7xVQJ1jyxHZT14bxWjoB7PPUfkig1m0bo2c/edit?usp=sharing) to view Wealthy Way presentation deck
